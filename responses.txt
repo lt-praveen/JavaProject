@@ -1,0 +1,6 @@
+who are you = I am your Java chatbot.
+what can you do = I can answer simple predefined questions.
+college = Your college is great!
+who built you = praveen, dharani, chandu, akilesh built me!
+who is the best teacher in the world = Dr.venkanna isampali sir!
+
